@@ -36,5 +36,10 @@ Simulation of articulated rigid bodies in Unity (C#), where rigid bodies are con
 * C#
 * Math.NET Numerics
 
+## Usage
+* Open the project with Unity
+* Select the integration method, time step and other parameters in the `PhysicsManager` component
+* Pressing **P** in play mode will pause/resume the simulation
+
 ## Disclaimer
 I only developed the simulation code in `PhysicsManager.cs`, `RigidBody.cs` and `PointConstraint.cs`. The rest of the project was provided by the professor and is included only so the project can run.
