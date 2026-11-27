@@ -1,17 +1,21 @@
+## Project Information
+* **Creation date**: March 02, 2026
+* **Context:** Master's Degree Project
+
 ## Overview
 Simulation of articulated rigid bodies in Unity (C#), where rigid bodies are connected through point constraints. The project implements three different ways of integrating and solving the dynamics, making it possible to compare how each one handles constraints in terms of stability and behavior.
 
 ## Features
-**Rigid bodies**
+### Rigid bodies
 * Full 6-DoF dynamics: position and orientation, with linear and angular velocity
 * Gravity, plus linear and angular damping
 * Gyroscopic term in the angular dynamics, since the inertia tensor changes with the orientation
 
-**Point constraints**
+### Point constraints
 * Joins two points, each belonging to a rigid body, or one body and a fixed point in space
 * Allows building chains and other articulated structures out of rigid bodies
 
-**Integration and constraint solvers**
+### Integration and constraint solvers
 * **Symplectic Euler with weak constraints:** constraints behave as penalty springs that add forces to the system. Simple and fast, but the joints stretch and a high stiffness is needed to keep them tight
 <p align = "center">
   <img width="538" height="300" alt="Symplectic" src="https://github.com/user-attachments/assets/3b3193ab-f6d4-4846-b13d-4e55cde3c2ef" />
@@ -27,10 +31,10 @@ Simulation of articulated rigid bodies in Unity (C#), where rigid bodies are con
   <img width="538" height="300" alt="Symplectic_strong" src="https://github.com/user-attachments/assets/eb584b5a-ae54-4364-8274-3524a55133e0" />
 </p>
 
-## Authorship
-I only developed the simulation code in `PhysicsManager.cs`, `RigidBody.cs` and `PointConstraint.cs`. The rest of the project was provided by the professor and is included only so the project can run.
-
 ## Technologies
 * Unity
 * C#
 * Math.NET Numerics
+
+## Disclaimer
+I only developed the simulation code in `PhysicsManager.cs`, `RigidBody.cs` and `PointConstraint.cs`. The rest of the project was provided by the professor and is included only so the project can run.
