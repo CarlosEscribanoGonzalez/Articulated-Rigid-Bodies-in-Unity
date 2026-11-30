@@ -34,7 +34,7 @@ Simulation of articulated rigid bodies in Unity (C#), connected through point co
 ## Technologies
 * Unity
 * C#
-* Math.NET Numerics
+* [Math.NET Numerics](https://numerics.mathdotnet.com/)
 
 ## Usage
 * Open the project with Unity
