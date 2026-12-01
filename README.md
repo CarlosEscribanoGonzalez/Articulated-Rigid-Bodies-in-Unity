@@ -1,6 +1,6 @@
 ## Project Information
 * **Creation date**: March 02, 2026
-* **Context:** Master's Degree Project
+* **Context**: Master's Degree Project
 
 ## Overview
 Simulation of articulated rigid bodies in Unity (C#), connected through **point constraints**. The project implements three different ways of integrating and solving the dynamics, making it possible to compare how each one handles constraints in terms of stability and behavior.
