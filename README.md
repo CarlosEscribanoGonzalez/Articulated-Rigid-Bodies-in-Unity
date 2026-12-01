@@ -42,4 +42,4 @@ Simulation of articulated rigid bodies in Unity (C#), connected through **point 
 * Pressing **P** in play mode will pause/resume the simulation
 
 ## Disclaimer
-I only developed the simulation code in `PhysicsManager.cs`, `RigidBody.cs` and `PointConstraint.cs`. The rest of the project was provided by the professor and is included only so the project can run.
+I developed only the simulation code in `PhysicsManager.cs`, `RigidBody.cs` and `PointConstraint.cs`. The rest of the project was provided by the professor and is included only so the project can run.
